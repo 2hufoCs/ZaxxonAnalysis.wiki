@@ -1,10 +1,10 @@
-Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories principales si vous voulez commencer à le découvrir en profondeur.
+Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories principales si vous voulez commencer à le découvrir en profondeur.<br/><br/>
 
 ## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept) 
 * ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
 * ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers)
-* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA)
-***
+* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA)<br/><br/>
+
 ## [Gameplay](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Gameplay)
 * ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif)
 * ### [3C](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/3C)
