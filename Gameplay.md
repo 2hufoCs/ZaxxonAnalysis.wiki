@@ -1,1 +1,1 @@
-/
+Cette page contient les informations à propos du gameplay de Zaxxon, de la boucle de gameplay jusqu'aux systèmes plus précis.
