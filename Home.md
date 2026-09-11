@@ -2,5 +2,5 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
 
 # Sommaire
 
-[Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Piliers-de-game-design) <br>
-[DA](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) <br>
+* [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Piliers-de-game-design) <br>
+* [DA](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) <br>
