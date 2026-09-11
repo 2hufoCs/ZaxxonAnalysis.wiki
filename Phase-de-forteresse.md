@@ -1,1 +1,1 @@
-/
+Le premier stage, le stage de forteresse, consiste à traverser une forteresse remplie d'obstacles et d'ennemis. Le joueur 
