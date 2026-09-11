@@ -2,4 +2,3 @@
 </br>
 </br>
 [test page](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Piliers-de-game-design) </br>
-[test page](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) </br>
