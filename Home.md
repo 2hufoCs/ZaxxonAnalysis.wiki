@@ -15,4 +15,6 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
   *  [Essence](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Essence) :3
   *  [Vaisseaux ennemis](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Vaisseaux-ennemis) :3
   *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles) :3
+  *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) :3
+  *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) :3
   *  [Boss robot](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boss-robot):33
