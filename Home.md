@@ -1,4 +1,4 @@
-Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories principales si vous voulez commencer à le découvrir en profondeur.<br><br>
+Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
 
 ## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept) 
 * ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
