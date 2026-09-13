@@ -1,1 +1,5 @@
-/
+La phase de boss est la dernière phase d'une partie de Zaxxon, à la fin de la seconde forteresse. Dû aux contraintes de budget et de temps, nous ne ferons pas un combat de boss avec une multitude d'attaques. Le robot de fin est très simple: il lance un missile impossible à esquiver très résistant vers le joueur. Si le joueur réussit à le détruire, alors le reste du combat est gagné, il suffit de tirer sur le robot un tas de fois.
+
+Le missile prend 6 lasers pour être détruit, le joueur devra donc être très réactif. Il peut aussi commencer à tirer dessus dès que le robot apparaît dans l'écran, pour gagner un peu d'avance et rendre le combat plus simple.
+
+Quand le joueur détruit le robot, il gagne un drapeau, et avance au prochain round: il recommence le jeu, tout en gardant son score et ses vies. Les drapeaux servent comme indicateur du nombre de victoires d'affilée du joueur.
