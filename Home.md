@@ -8,9 +8,9 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
 * ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif) :D
 * ### [3C](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/3C) :D
 * ### [Boucle de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boucle-De-Jeu)
-  *  [Phase de forteresse](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-forteresse) :D
-  *  [Phase d’espace cosmique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-d%E2%80%99espace-cosmique) :D
-  *  [Phase de boss](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-boss) :D
+  *  [Phase de forteresse](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-forteresse)
+  *  [Phase d’espace cosmique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-d%E2%80%99espace-cosmique)
+  *  [Phase de boss](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-boss)
 * ### [Systèmes de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Syst%C3%A8mes-de-jeu) :3
   *  [Essence](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Essence) :3
   *  [Vaisseaux ennemis](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Vaisseaux-ennemis) :3
