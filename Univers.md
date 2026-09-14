@@ -4,4 +4,4 @@ Le jeu se déroule dans l’espace, l’environnement alternant entre colonie sp
 Les oeuvres de fiction traitant des batailles intergalactiques font fureur de nos jours, que ce soit dans les films, livres ou jeux vidéos. Notre jeu fait référence à des oeuvres tels que star wars ou Space Invaders.
 
 ### Les forteresses
-Les forteresses rappellent de grands vaisseaux spatiaux de guerre en science fiction. Avec leur apparence très technologique on peut imaginer attaquer un vilaint géant.
+Les forteresses rattachent notre jeu au sujet de la colonisation spatiale. Avec leur apparence très technologique, on peut imaginer qu'une certaine population extraterrestre essaie d'agrandir son empire, et qu'il faut essayer à tout prix de la stopper dans son élan.
