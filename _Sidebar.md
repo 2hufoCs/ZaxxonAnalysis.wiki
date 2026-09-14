@@ -1,7 +1,7 @@
 ## [Acceuil](https://github.com/2hufoCs/ZaxxonAnalysis/wiki)
 ## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept)
 * ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
-* ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers)
+* ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers) !!
 * ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA)
 ## [Gameplay](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Gameplay)
 * ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif)
@@ -10,10 +10,10 @@
   *  [Phase de forteresse](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-forteresse)
   *  [Phase d’espace cosmique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-d%E2%80%99espace-cosmique)
   *  [Phase de boss](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-boss)
-* ### [Systèmes de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Syst%C3%A8mes-de-jeu)
+* ### [Systèmes de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Syst%C3%A8mes-de-jeu) !!
   *  [Essence](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Essence)
-  *  [Vaisseaux ennemis](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Vaisseaux-ennemis)
-  *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles)
-  *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles)
-  *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score)
+  *  [Vaisseaux ennemis](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Vaisseaux-ennemis) !!
+  *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles) !!
+  *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) !!
+  *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) !!
   *  [Boss robot](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boss-robot)
