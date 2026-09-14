@@ -17,5 +17,4 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
   *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles) :3
   *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) :3
   *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) :3
-  *  [Boss robot](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boss-robot) :3
 * ### [Interface](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Interface) :D
