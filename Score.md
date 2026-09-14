@@ -1,5 +1,4 @@
-Le score permet d'évaluer le niveau de réussite d’une partie. Il y a différents moyen de gagner du score. <br>
-Tous les 10000 de score, le joueur gagne un vie en plus avec un max de 3 vie.
+Le score permet d'évaluer le niveau de réussite d’une partie. Il y a différents moyen de gagner du score: <br>
 
 | Condition  | Score |
 | ------------- | ------------- |
@@ -10,3 +9,5 @@ Tous les 10000 de score, le joueur gagne un vie en plus avec un max de 3 vie.
 | Détruire un baril d’essence. | 300 |
 | Détruire une tourelle. | 500 |
 | Détruire un obstacle. | 100 |
+
+<br>Tous les 10000 points de score, le joueur gagne un vie supplémentaire (limité à 3 vies au total).
