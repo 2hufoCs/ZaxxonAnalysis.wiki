@@ -16,5 +16,4 @@
   *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles) !!L
   *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) !!L
   *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) !!L
-  *  [Boss robot](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boss-robot)
 * ### [Interface](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Interface) !!L
