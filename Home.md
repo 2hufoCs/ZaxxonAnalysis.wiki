@@ -2,8 +2,8 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
 
 ## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept) 
 * ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
-* ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers) :3
-* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA):D  <br><br>
+* ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers) 
+* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) <br><br>
 ## [Gameplay](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Gameplay)
 * ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif)
 * ### [3C](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/3C)
@@ -11,10 +11,10 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
   *  [Phase de forteresse](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-forteresse)
   *  [Phase d’espace cosmique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-d%E2%80%99espace-cosmique)
   *  [Phase de boss](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-boss)
-* ### [Systèmes de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Syst%C3%A8mes-de-jeu) :3
+* ### [Systèmes de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Syst%C3%A8mes-de-jeu) 
   *  [Essence](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Essence)
-  *  [Vaisseaux ennemis](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Vaisseaux-ennemis) :3
-  *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles) :3
-  *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) :3
-  *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) :3
-* ### [Interface](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Interface) :D
+  *  [Vaisseaux ennemis](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Vaisseaux-ennemis) 
+  *  [Tourelles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Tourelles) 
+  *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) 
+  *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) 
+* ### [Interface](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Interface) 
