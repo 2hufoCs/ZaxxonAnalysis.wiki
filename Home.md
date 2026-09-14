@@ -1,6 +1,6 @@
-<center><img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/45fc2a98-bd40-40ee-9928-45fad6dc2c9c" /> </center>
+<p align="center"><img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/45fc2a98-bd40-40ee-9928-45fad6dc2c9c" /> </p>
 
-Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
+### Bienvenue sur le GDD de notre jeu en cours de développement, Zaxxon! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
 
 ## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept) 
 * ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
