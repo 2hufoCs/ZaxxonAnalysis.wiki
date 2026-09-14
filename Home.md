@@ -5,7 +5,7 @@ Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories pr
 * ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers) :3
 * ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA):D  <br><br>
 ## [Gameplay](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Gameplay)
-* ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif) :D
+* ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif)
 * ### [3C](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/3C)
 * ### [Boucle de jeu](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boucle-De-Jeu)
   *  [Phase de forteresse](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-forteresse)
