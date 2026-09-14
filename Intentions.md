@@ -1,4 +1,4 @@
-Le thème principal de Zaxxon est l'espace, un sujet passionant pour de nombreuses personnes. Le jeu place le joueur dans la peau d'un conducteur de vaisseau spatial, qui envahit des forteresses ennemies et affronte d'autres vaisseaux spatiaux.
+Zaxxon est un scroller shoot'em up où le joueur doit abattre des vaisseaux ennemis et survivre le plus longtemps possible. Il traversera des forteresses gardées par des tourelles, combattra des vaisseaux dans l'espace intergalactique, et affrontera finalement le boss robot qui donne son nom au jeu, Zaxxon.
 
 # Piliers de game design
 
