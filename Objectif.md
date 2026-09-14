@@ -1,3 +1,3 @@
 Pour les joueurs amateurs, le but du jeu est de traverser deux forteresses (reliées entre elles par un combat dans l'espace intergalactique), et battre le boss robot Zaxxon. Cela pose déjà un vrai challenge, car le jeu sera punitif avec les collisions et donnera peu de vies au joueur.
 
-Néanmoins, une fois que le joueur aura mieux maîtrisé le jeu, son vrai but est de survivre et d'amasser le plus de points possible. C'est cela qui fait raffoler les joueurs d'arcade les plus déterminés. C'est pour cela que le jeu recommence après avoir battu le boss, pour que le joueur fasse de son mieux pour rentrer dans le podium.
+Néanmoins, une fois que le joueur aura mieux maîtrisé le jeu, son vrai but est de survivre et d'amasser le plus de points possible. C'est cela qui fait raffoler les joueurs d'arcade les plus déterminés. Pour cette raison, le jeu recommence après avoir battu le boss, dans le but de laisser au joueur l'opportunité de laisser sa place dans le podium.
