@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/45fc2a98-bd40-40ee-9928-45fad6dc2c9c" />
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/45fc2a98-bd40-40ee-9928-45fad6dc2c9c" />
 
 Bienvenue sur notre wiki du fameux jeu d'arcade Zaxxon! Voici les catégories principales pour commencer à le découvrir en profondeur.<br><br>
 
