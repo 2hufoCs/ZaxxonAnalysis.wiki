@@ -1,1 +1,1 @@
-/
+Zaxxon est un scroller shoot'em up où le joueur doit abattre des vaisseaux ennemis et survivre le plus longtemps possible. Il traversera des forteresses gardées par des tourelles, combattra des vaisseaux dans l'espace intergalactique, et affrontera finalemenent le boss robot qui donne son nom au jeu, Zaxxon.
