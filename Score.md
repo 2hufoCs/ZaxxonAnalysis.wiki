@@ -1,4 +1,4 @@
-Le score est le moyen d'évaluer la réussite d’une partie. Il y a différent moyen de gagner du score. <br>
+Le score permet d'évaluer le niveau de réussite d’une partie. Il y a différents moyen de gagner du score. <br>
 Tous les 10000 de score, le joueur gagne un vie en plus avec un max de 3 vie.
 
 | Condition  | Score |
