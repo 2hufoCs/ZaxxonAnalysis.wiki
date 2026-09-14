@@ -1,7 +1,10 @@
 L’interface utilisateur permet de communiquer des éléments importants au joueur. Dans le cas de Zaxxon, l’interface contient:
 
-- En haut à gauche, on peut voir le meilleur score et le score actuelle
-- La bar sur la gauche indique la hauteur du joueur
-- En bas de l'écran il y a le bar d'essence.
-- Au dessus du bar d’essence, à gauche, il y a le nombre de vie, un avion = une vie.
-- Au dessus du bar d’essence, à droite, il y a le conteur pour le nombre d'avions ennemis, [pour le score bonus](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score).
+<img width="548" height="623" alt="image" src="https://github.com/user-attachments/assets/547d3d56-738b-4614-960d-ea488b766167" />
+
+1 - Le meilleur score et le score actuelle <br>
+2 - Bar de la hauteur du joueur.<br>
+3 - Bar d'essence.<br>
+4 - Nombre de vie, un avion = une vie.<br>
+5 - Conteur pour le nombre d'avions ennemis, [pour le score bonus](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score).<br>
+6 - Nombre de tour.<br>
