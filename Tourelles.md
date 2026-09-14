@@ -3,5 +3,6 @@ Les tourelles peuvent être détruites par le joueur s'il leur tire dessus assez
 Il y a deux types de tourelles: 
 * les vertes, qui tirent à l’horizontal;
 * les grises, qui tirent vers la direction d'arrivée du joueur.
-<br><br>
+<p>
 Les tourelles tirent trois projectile d'affilée. Entrer en collision directe avec l'une des tourelles tue le joueur.
+</p>
