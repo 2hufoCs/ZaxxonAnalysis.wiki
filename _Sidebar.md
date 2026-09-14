@@ -2,7 +2,7 @@
 ## [Concept](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Concept)
 * ### [Intentions](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Intentions)
 * ### [Univers](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Univers) !!L
-* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) 
+* ### [Direction Artistique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/DA) !!C
 ## [Gameplay](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Gameplay)
 * ### [Objectif](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Objectif)
 * ### [3C](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/3C)
@@ -17,3 +17,4 @@
   *  [Obstacles](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Obstacles) !!L
   *  [Score](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Score) !!L
   *  [Boss robot](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Boss-robot)
+* ### [Interface](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Interface) !!L
