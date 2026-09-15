@@ -1,4 +1,4 @@
-Le jeu contient plusieurs types d’obstacles. Ils apparaissent tous dans la partie forteresse du jeu, et tuent le joueur s'il touche directement l'un d'entre eux.<br><br>
+Le jeu contient plusieurs types d’obstacles. Ils apparaissent tous dans la partie forteresse du jeu, et tuent le joueur s'il touche directement l'un d'entre eux.<br>
 
 Les avions apparaissent sur le sol, le joueur doit être proche du sol pour pouvoir entrer en collision. Ils peuvent être détruits avec le tir du joueur, et ne posent généralement pas de gros problème.<br><br>
 
