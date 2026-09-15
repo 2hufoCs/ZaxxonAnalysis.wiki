@@ -2,10 +2,10 @@ Le score permet d'évaluer le niveau de réussite d’une partie. Il y a différ
 
 | Condition  | Score |
 | ------------- | ------------- |
-| Tué un vaisseau ennemi. | 200 |
-| Tué 20 vaisseaux ennemis en un tour. |  1000 |
-| Tué le boss. | 200 |
-| Tué le boss sans qu’il tire un missile.  | 1000 |
+| Tuer un vaisseau ennemi. | 200 |
+| Tuer 20 vaisseaux ennemis en un tour. |  1000 |
+| Tuer le boss. | 200 |
+| Tuer le boss sans qu’il tire un missile.  | 1000 |
 | Détruire un baril d’essence. | 300 |
 | Détruire une tourelle. | 500 |
 | Détruire un obstacle. | 100 |
