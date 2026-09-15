@@ -8,4 +8,4 @@ Puisque les tourelles se trouveront au sol, voler et maneuvrer dans les airs est
 
 Les murs représentent un danger conséquent pour les joueurs. Ceux-ci devront passer à travers un petit espace pour les éviter. Pour permettre aux joueurs de comprendre leur position, une barre à gauche de l'écran indique leur altitude. L'ombre du vaisseau est aussi un moyen subtile de leur donner un indice à propos de leur hauteur. Tirer dans les murs est aussi un bon moyen de savoir la hauteur actuelle, et permet de mieux se réajuster.
 
-La première forteresse ne contient que des murs simples, alors que la seconde forteresse (trouvée après la phase d'espace cosmique) contient également des champs de force, forçant le joueur à traverser des espaces encore plus petits.
+La première forteresse ne contient que des murs simples, alors que la seconde forteresse (trouvée après la phase d'[espace cosmique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-d%E2%80%99espace-cosmique)) contient également des champs de force, forçant le joueur à traverser des espaces encore plus petits.
