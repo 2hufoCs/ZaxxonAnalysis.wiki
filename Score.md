@@ -10,4 +10,4 @@ Le score permet d'évaluer le niveau de réussite d’une partie. Il y a différ
 | Détruire une tourelle. | 500 |
 | Détruire un obstacle. | 100 |
 
-<br>Tous les 10000 points de score, le joueur gagne un vie supplémentaire (limité à 3 vies au total).
+<br>Tous les **10000** points de score, le joueur gagne un vie supplémentaire (limité à 3 vies au total).
