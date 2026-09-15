@@ -4,5 +4,5 @@ Il y a deux types de tourelles:
 * les tourelles _**vertes**_, qui tirent à l’horizontal;
 * les tourelles _**grises**_, qui tirent vers la direction d'arrivée du joueur.
 <p>
-Les tourelles tirent _**trois projectile d'affilée**_. Entrer en collision directe avec l'une des tourelles tue le joueur.
+Les tourelles tirent trois projectile d'affilée. Entrer en collision directe avec l'une des tourelles tue le joueur.
 </p>
