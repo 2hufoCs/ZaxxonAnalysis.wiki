@@ -4,5 +4,5 @@ Pour faire une distinction claire entre le joueur et les forteresses ennemies, l
 
 ### Style de rendu
 
-Puisque le nombre de pixels sur l'écran est limité, il est important que chaque élément soit lisible. Nous ne ferons pas de lineart autour des objets, et le lighting ainsi que les détails resteront très simples.<br>
-Un objet avec une silouhette simple mais efficace est bien meilleur qu'un objet avec beaucoup de détails mais que l'on a du mal à distinguer du fond et des objets adjacents.
+Puisque le nombre de pixels sur l'écran est limité, il est important que **_chaque élément soit lisible_**. Nous ne ferons pas de lineart autour des objets, et le lighting ainsi que les détails resteront très simples.<br>
+Un objet avec une **_silouhette simple mais efficace_** est bien meilleur qu'un objet avec beaucoup de détails mais que l'on a du mal à distinguer du fond et des objets adjacents.
