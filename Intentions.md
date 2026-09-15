@@ -1,4 +1,4 @@
-Zaxxon sera un scroller shoot'em up où le joueur doit abattre des vaisseaux ennemis et survivre le plus longtemps possible. Il traversera des forteresses gardées par des tourelles, combattra des vaisseaux dans l'espace intergalactique, et affrontera finalement le boss robot qui donne son nom au jeu, Zaxxon.
+Zaxxon sera un scroller shoot'em up où le joueur doit abattre des vaisseaux ennemis et survivre le plus longtemps possible. Il traversera des [forteresses](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-forteresse) gardées par des tourelles, combattra des vaisseaux dans [l'espace intergalactique](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-d%E2%80%99espace-cosmique), et affrontera finalement le [boss robot](https://github.com/2hufoCs/ZaxxonAnalysis/wiki/Phase-de-boss) qui donne son nom au jeu, Zaxxon.
 
 # Piliers de game design
 
